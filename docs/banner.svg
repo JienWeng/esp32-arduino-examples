@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="esp32-arduino-examples">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16243b"/></linearGradient>
+<clipPath id="c"><rect width="1280" height="320" rx="18"/></clipPath><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern></defs>
+<rect width="1280" height="320" rx="18" fill="url(#g)"/><rect width="1280" height="320" rx="18" fill="url(#d)"/>
+<rect x="56" y="58" width="6" height="96" rx="3" fill="#E7352C"/>
+<g clip-path="url(#c)"><circle cx="1150" cy="70" r="140" fill="#E7352C" fill-opacity="0.07"/><circle cx="1210" cy="250" r="90" fill="#E7352C" fill-opacity="0.05"/></g>
+<text x="84" y="82" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#E7352C">MICROCONTROLLERS · ARDUINO SKETCHES</text>
+<text x="84" y="134" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc">esp32-arduino-examples</text>
+<text x="84" y="178" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">Two small ESP32 sketches: an LED fade with PWM and LED control from Telegram</text>
+<rect x="84" y="240" width="126" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#E7352C" stroke-opacity="0.55"/>
+<text x="102" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">2 sketches</text>
+<rect x="222" y="240" width="207" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#E7352C" stroke-opacity="0.55"/>
+<text x="240" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">PWM at 5 kHz, 8-bit</text>
+<rect x="441" y="240" width="243" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#E7352C" stroke-opacity="0.55"/>
+<text x="459" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">LED on GPIO16 and GPIO2</text>
+<rect x="696" y="240" width="225" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#E7352C" stroke-opacity="0.55"/>
+<text x="714" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Telegram bot commands</text>
+</svg>
